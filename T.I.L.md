@@ -1,4 +1,4 @@
-# html/css 1~3
+# Day 1. html/css 1~3
 
 1. html 기본 의미 markup language라는 것, 즉 자료의 구조를 표현하기 위한 것
 2. html 기본 태그들 p, h1, img, a, button, li와 속성에 대해서.
