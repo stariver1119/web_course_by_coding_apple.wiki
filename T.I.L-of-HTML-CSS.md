@@ -29,6 +29,6 @@
 
 # Day 8. html/css 12, and about code review
 12. z-index를 이용해 요소들의 상하(위로 띄우는)순서를 정할 수 있고, 반응형 웹에서 폭이나 높이를 수정하기 위한 속성들을 실습해보았다. 이에따라 css에 필수적으로 가져가면 좋은 속성들도 여러개 알게 되었는데 그걸 통합한 파일을 작성해서 모든 html파일을 작성할때 기본으로 사용하라는 추천도 받았다.
-- code review. 위에 내용을 설명하며 우연히 necolas의 github가 연결되어 contribute에 commit이외에 issue와 code review도 있다는 것을 알게 되었다. 따라서 issue를 먼저 연습해본 이후에(이는 이 repo의 첫 이슈에서 확인할 수 있다.) code review를 하는 법도 확인해보았는데 협업이 아니더라도 주기적으로 내 코드를 리뷰하는 시간을 가지면 좋겠다는 생각을 했다. 따라서 나는 다음 공부때 바로 코드리뷰부터 해볼 생각이다. 
-[necolas의 normalize repo](https://github.com/necolas/normalize.css)
+- code review. 위에 내용을 설명하며 우연히 necolas의 github가 연결되어 contribute에 commit이외에 issue와 code review도 있다는 것을 알게 되었다. 따라서 issue를 먼저 연습해본 이후에(이는 이 repo의 첫 이슈에서 확인할 수 있다.) code review를 하는 법도 확인해보았는데 협업이 아니더라도 주기적으로 내 코드를 리뷰하는 시간을 가지면 좋겠다는 생각을 했다. 따라서 나는 다음 공부때 바로 코드리뷰부터 해볼 생각이다. <br>
+[necolas의 normalize repo](https://github.com/necolas/normalize.css)<br>
 [how to code review in git hub](https://velog.io/@eunjeong/GitHub%EC%97%90%EC%84%9C-%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%EB%A5%BC)
