@@ -26,9 +26,12 @@
 10. background에 색상이외에 이미지를 넣고 디자인요소를 넣을 수 있는 방법들을 확인했고, html의 각 네모 박스끼리 겹치면 margin을 조정했을 때 같이 움직이는 margin collapse effect라는 버그도 알게 되었다. 더해서 간단한 문구와 버튼을 쇼핑몰처럼 보이게 만드는 숙제가 있었는데 깔끔하게 해두었다.
 
 # Day 7. html/css 11
+11. position 속성에서 줄 수 있는 여러 값과 응용 방법들을 배우고 실습함. 해당 속성의 특징이 뚜렸하여 기록하려함. position 속성은 기준점을 잡기 위해 사용하는 속성이며 크게 두가지 특성이 눈에 뛰는데 하나는 좌표이동이 가능하다는 것이고 다른 하나는 float를 사용했을 때 처럼 공중에 뜬다는 점이다.
+
+- 이날은 피곤함을 뚫고 공부를 이어나갔다는데에 칭찬을 해주고 싶다. 원래 강의시청만 하고 접으려다가 동기부여 영상을 좀 더 보고 실습까지 마무리 하였다.
 
 # Day 8. html/css 12, and about code review
 12. z-index를 이용해 요소들의 상하(위로 띄우는)순서를 정할 수 있고, 반응형 웹에서 폭이나 높이를 수정하기 위한 속성들을 실습해보았다. 이에따라 css에 필수적으로 가져가면 좋은 속성들도 여러개 알게 되었는데 그걸 통합한 파일을 작성해서 모든 html파일을 작성할때 기본으로 사용하라는 추천도 받았다.
 - code review. 위에 내용을 설명하며 우연히 necolas의 github가 연결되어 contribute에 commit이외에 issue와 code review도 있다는 것을 알게 되었다. 따라서 issue를 먼저 연습해본 이후에(이는 이 repo의 첫 이슈에서 확인할 수 있다.) code review를 하는 법도 확인해보았는데 협업이 아니더라도 주기적으로 내 코드를 리뷰하는 시간을 가지면 좋겠다는 생각을 했다. 따라서 나는 다음 공부때 바로 코드리뷰부터 해볼 생각이다. <br>
 [necolas의 normalize repo](https://github.com/necolas/normalize.css)<br>
-[how to code review in git hub](https://velog.io/@eunjeong/GitHub%EC%97%90%EC%84%9C-%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%EB%A5%BC)
+[how to code review in git hub _by eunjeong](https://velog.io/@eunjeong/GitHub%EC%97%90%EC%84%9C-%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%EB%A5%BC)
