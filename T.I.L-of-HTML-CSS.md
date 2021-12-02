@@ -35,3 +35,6 @@
 - code review. 위에 내용을 설명하며 우연히 necolas의 github가 연결되어 contribute에 commit이외에 issue와 code review도 있다는 것을 알게 되었다. 따라서 issue를 먼저 연습해본 이후에(이는 이 repo의 첫 이슈에서 확인할 수 있다.) code review를 하는 법도 확인해보았는데 협업이 아니더라도 주기적으로 내 코드를 리뷰하는 시간을 가지면 좋겠다는 생각을 했다. 따라서 나는 다음 공부때 바로 코드리뷰부터 해볼 생각이다. <br>
 [necolas의 normalize repo](https://github.com/necolas/normalize.css)<br>
 [how to code review in git hub _by eunjeong](https://velog.io/@eunjeong/GitHub%EC%97%90%EC%84%9C-%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%EB%A5%BC)
+
+# Day 9. html/css 13
+13. form으로 여러 input값을 감싸는 것을 배웠고 여러가지 예시 속성들과 태그들을 봤다. 그러나 너무 많은 종류 때문에 강의에서는 필요에 의해서 검색해서 찾는 것을 추천했다. 따라서 나는 강의에서 주어진 실습과 더불어서 강의에서 이미 만들었던 폼들을 활용하여 그것을 하나로 합쳐 하나의 작은 프론트앤드 웹사이트를 만드는 것을 기획했다. 따라서 다음 공부때는 contact us를 만드는 숙제를 마친 이후에 직접 작은 웹사이트를 만들어야겠다. wiki를 보니 저번 공부때 이번에 코드리뷰 한다고 했는데 못했다. 내일 남는 시간을 이용해서 해보면 좋을 것 같다.
