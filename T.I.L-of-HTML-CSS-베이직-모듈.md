@@ -50,3 +50,6 @@
 
 # Day 13. html/css shopping mall
 3. *shopping mall project*. 4가지 페이지 종류와 1가지 스크립트 코드를 사용하여, shopping mall 서비스가 가져야할 기본적인 프론트 앤드 파트를 완성했습니다. 오직 배운것과 검색만을 활용하여 내가 생각하는 것을 처음으로 만들어본 경험이었습니다. 아주 재밌는 경험이었고 github의 project기능도 사용해보면서 여러가지를 경험할 수 있었습니다. 이제 다시 학습으로 돌아가서 베이직 모듈을 마무리 하고 다음 중급 모듈 공부로 넘어가겠습니다.
+
+# Day 14. html/css 15 table, vertical-align
+15. table 태그를 이용한 표를 만드는 활용과 섹션 나누는 방법 등등, tr td th thead tbody 태그들의 기능 및 사용 방법들 그리고, vertical-align을 이용해서 텍스트의 상하 정렬을 하는것을 실습해보았다.
